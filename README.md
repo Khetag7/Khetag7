@@ -1,5 +1,4 @@
-# Hi! I'm Khetag Kodzasov
-## Frontend Developer
+# Hi! I'm Frontend Developer
 
 <div align="left">
 
